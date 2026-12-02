@@ -1,0 +1,16 @@
+# Credentials and machine-specific data
+**/config_wifi.h
+.env
+.env.*
+**/NOVA_IP*.mat
+**/nova_ip*.mat
+**/perfiles_nova.mat
+**/RESULTADOS/*
+!**/RESULTADOS/INDICE_ENSAYOS_HISTORICOS_v7.csv
+!**/RESULTADOS/PERFILES_VALIDADOS.csv
+*.asv
+*.slxc
+slprj/
+*.mex*
+.DS_Store
+Thumbs.db
